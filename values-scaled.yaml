@@ -1,0 +1,13 @@
+kubeStateMetrics:
+  enabled: true
+prometheus:
+  enabled: true
+  prometheusSpec:
+    replicas: 2
+grafana:
+  enabled: true
+  replicas: 2
+alertmanager:
+  enabled: true
+  alertmanagerSpec:
+    replicas: 2
